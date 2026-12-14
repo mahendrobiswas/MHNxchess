@@ -1,0 +1,6 @@
+{
+  "name": "CosmoAI",
+  "description": "A stunning dark celestial-themed Gemini AI workspace containing responsive chat nodes, interactive creative tools, and beautiful custom animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
